@@ -16,6 +16,9 @@ export default function Sobre() {
           <p className="text-lg text-slate-300 leading-8 mb-6">
             Olá, me chamo Eduardo Bispo, sou aluno do Sesi petrolina,
             atualmente cursando desenvolvimento de sistemas pelo Senai-PE.
+
+
+            DESENVOLVEDOR FULLSTACK
           </p>
 
           <button className="bg-blue-600 hover:bg-indigo-700 px-6 py-3 rounded-lg font-semibold text-xl">
